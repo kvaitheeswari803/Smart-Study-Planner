@@ -6,12 +6,7 @@ const { notFound, errorHandler } = require('./middleware/errorHandler');
 
 const app = express();
 
-// CLIENT_URL can hold several origins separated by commas
-const allowedOrigins = (process.env.CLIENT_URL || 'http://localhost:5173')
-  .split(',')
-  .map((o) => o.trim().replace(/\/$/, ''));
-
-app.use(cors({ origin: allowedOrigins }));
+app.use(cors());
 app.use(express.json());
 
 app.get('/', (req, res) => res.json({ message: 'Smart Study Planner API is running' }));
