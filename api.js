@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://smart-study-planner-oixv.onrender.com/api";
 
 export function getToken() {
   return localStorage.getItem("token");
